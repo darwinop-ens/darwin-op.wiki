@@ -18,6 +18,6 @@ iface eth0 inet dhcp</pre>
 
 Now you have two configuration files and the symbolic link <tt>/etc/network/interface</tt> can be set to select one configuration or the other.
 When you want to switch to dynamic IP configuration, run the following command:
-<pre>sudo rm /etc/network/interfaces && sudo ln -s /etc/network/interfaces.dynamic /etc/network/interfaces</pre>
+<pre>$ sudo rm /etc/network/interfaces && sudo ln -s /etc/network/interfaces.dynamic /etc/network/interfaces</pre>
 The command to switch to static IP configuration is:
-<pre>sudo rm /etc/network/interfaces && sudo ln -s /etc/network/interfaces.static /etc/network/interfaces</pre>
+<pre>$ sudo rm /etc/network/interfaces && sudo ln -s /etc/network/interfaces.static /etc/network/interfaces</pre>
