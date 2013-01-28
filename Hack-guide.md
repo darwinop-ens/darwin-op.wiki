@@ -8,3 +8,4 @@ Here is a list of proposed hacks:
 * [[switch to valid update servers]]
 * [[use dynamic network configuration]]
 * [[install git on DARwIn-OP]]
+* [[use our embeded software]]
