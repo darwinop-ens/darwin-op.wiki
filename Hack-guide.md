@@ -9,3 +9,4 @@ Here is a list of proposed hacks:
 * [[use dynamic network configuration]]
 * [[install git on DARwIn-OP]]
 * [[use our embeded software]] darwinop-ens
+* [[execute programs as normal user]]
