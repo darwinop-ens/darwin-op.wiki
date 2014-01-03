@@ -30,3 +30,15 @@ Add the following to the end of this file:
 @realtime hard   rtprio 100</pre>
 
 Then, you need to log off/log on again or to restart the robot in order to make this change active.
+
+***
+
+###Launch demo as normal user
+
+After the two previous modifications, the demo program is now able to execute as non-root user. You can modify the launch script <tt>/etc/rc.local</tt> to launch the program <tt>/darwin/Linux/project/demo/demo</tt> as normal user:
+
+<pre>$ sudo nano /etc/rc.local</pre>
+
+Then, by the end of this file, modify the line <tt>/darwin/Linux/project/demo/demo</tt> with the following one:
+
+<pre>sudo -u darwin /darwin/Linux/project/demo/demo</pre>
