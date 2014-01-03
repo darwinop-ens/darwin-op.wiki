@@ -2,7 +2,7 @@ The demo program usually requires root privileges to execute correctly because i
 
 ***
 
-1. Webcam
+###Webcam
 
 By default, the user “darwin” does not have the rights to use the webcam, in order to enable the webcam, you need to enter the following command in a shell window:
 
@@ -12,7 +12,7 @@ Then, you need to log off/log on again or to restart the robot in order to make 
 
 ***
 
-2. Real-time threads
+###Real-time threads
 
 By default, non-root users cannot create real-time threads like the LinuxMotionTimer one. You need to enter the following commands in a shell window:
 
