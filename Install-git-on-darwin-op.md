@@ -11,7 +11,7 @@ This source package requires several dependencies to be built, here is the comma
 
 We can now build everything locally:
 <pre>$ unzip v1.7.10.4.zip
-$ cp git-1.7.10.4/
+$ cd git-1.7.10.4/
 $ make prefix=/usr all
 $ sudo make prefix=/usr install</pre>
 
