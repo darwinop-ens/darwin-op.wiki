@@ -4,6 +4,6 @@ DARwIn-OP has a minimal embedded operating system and you might need to install 
 
 Actually, the software mirrors were just moved to other Ubuntu servers. The switch to these new servers is really simple, you need to edit the file <tt>/etc/apt/source.list</tt>:
 
-<pre>$ sudo gedit /etc/apt/source.list</pre>
+<pre>$ sudo gedit /etc/apt/sources.list</pre>
 
 In this file, you need to replace all occurences of <tt>http://archive.ubuntu.com/</tt> by <tt>http://old-releases.ubuntu.com/</tt>. After this change, <tt>apt-get</tt> will now work again.
