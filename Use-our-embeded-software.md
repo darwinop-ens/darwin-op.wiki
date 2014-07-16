@@ -12,7 +12,7 @@ After that, you can create a new directory <tt>/darwin</tt> and give its ownersh
 <pre>$ sudo mkdir /darwin
 $ sudo chown -R darwin:darwin /darwin</pre>
 
-You're now ready to import our source code:
+You're now ready to import our source code (attention de ne pas oublier le . terminal sur la seconde commande):
 <pre>$ cd /darwin/
 $ git clone https://github.com/darwinop-ens/darwin-op.git .</pre>
 
