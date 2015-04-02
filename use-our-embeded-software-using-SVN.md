@@ -14,7 +14,7 @@ $ sudo chown -R darwin:darwin /darwin</pre>
 
 You're now ready to import our source code (make sure you don't forget the trailing . at the end of the second command line):
 <pre>$ cd /darwin/
-$ svn checkout https://github.com/darwinop-ens/darwin-op .</pre>
+$ svn checkout https://github.com/darwinop-ens/darwin-op/trunk .</pre>
 
 In the future, you can keep your software up-to-date, with the following command:
 <pre>$ cd /darwin/
