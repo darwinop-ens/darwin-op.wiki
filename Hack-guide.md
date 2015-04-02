@@ -7,6 +7,16 @@ These modifications are tested successfuly on our DARwIn-op but we are not the s
 Here is a list of proposed hacks:
 * [[switch to valid update servers]]
 * [[use dynamic network configuration]]
+* [[execute programs as normal user]]
+
+<br/>
+Two following methods will make your Darwin-op using our embedded software. We recommend using the subversion method which is straightforward and does not require additional software to be installed.
+
+<br/>
+Install using subversion (SVN):
+* [[use our embeded software|use our embeded software using SVN]] darwinop-ens
+
+<br/>
+Install using GIT:
 * [[install git on DARwIn-OP]]
 * [[use our embeded software]] darwinop-ens
-* [[execute programs as normal user]]
