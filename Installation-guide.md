@@ -7,12 +7,12 @@ Two following methods will make your Darwin-op using our embedded software. We r
 
 <br/>
 Install using subversion (SVN):
-* [[use our embeded software|use our embeded software using SVN]] darwinop-ens
+* [[use our embeded software using SVN]]
 
 <br/>
 Install using GIT:
 * [[install git on DARwIn-OP]]
-* [[use our embeded software]] darwinop-ens
+* [[use our embeded software]]
 
 <br/>
 Additional install steps (required if you want to use our [Simulink library](https://github.com/darwinop-ens/simulink):
