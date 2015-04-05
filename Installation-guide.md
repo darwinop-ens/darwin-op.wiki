@@ -15,5 +15,5 @@ Install using GIT:
 * [[use our embeded software]]
 
 <br/>
-Additional install steps (required if you want to use our [Simulink library](https://github.com/darwinop-ens/simulink):
+Additional install steps (required if you want to use our [Simulink library](https://github.com/darwinop-ens/simulink)):
 * [[execute programs as normal user]]
